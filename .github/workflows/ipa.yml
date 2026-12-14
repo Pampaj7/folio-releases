@@ -1,0 +1,43 @@
+name: iPad build
+
+# Builds the unsigned Folio .ipa from the private source repo, for its scripts/release.sh.
+# The source is read with a read-only deploy key (secret FOLIO_SOURCE_KEY). This repo is
+# public, so its logs are too: the build's output stays on the runner, and only the .ipa
+# leaves it. Only people with write access here can start it.
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Commit of Pampaj7/folio to build (one on its ios branch)
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  ipa:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Pampaj7/folio
+          ref: ${{ inputs.ref }}
+          ssh-key: ${{ secrets.FOLIO_SOURCE_KEY }}
+          persist-credentials: false
+          path: src
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios
+      # On failure only the error headlines and their file:line are shown, never source lines.
+      - name: Unsigned Folio.ipa
+        working-directory: src
+        run: |
+          if ! packaging/ios/bundle.sh > ../build.log 2>&1; then
+            grep -E '^error|^ *--> ' ../build.log | head -40
+            exit 1
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: folio-ipa
+          path: src/target/ios/Folio-*-unsigned.ipa
+          retention-days: 3
