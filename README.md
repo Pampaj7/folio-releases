@@ -12,18 +12,22 @@ This repository only hosts the **installers** of each version. Every [release](h
 
 | Device | What to install |
 | :--- | :--- |
-| Android 6 or later, phone or tablet | `folio-<version>.apk`, best through Obtainium |
+| Android 6 or later, most phones and tablets | `folio-<version>-arm64-v8a.apk`, best through Obtainium |
+| Android 6 or later, older 32-bit phones and tablets | `folio-<version>-armeabi-v7a.apk` |
+| Android 6 or later, Intel or AMD devices (Chromebooks, emulators) | `folio-<version>-x86_64.apk` |
 | iPad, iPadOS 15 or later (experimental) | through SideStore, or `folio-<version>.ipa` |
 | Windows 10 or later, macOS | `folio-<version>-windows.zip`, `folio-<version>-macos.zip`, when a release includes them |
+
+Each Android file holds only what one kind of processor needs (about 13 MB). Obtainium picks the right one by itself.
 
 ## Android
 
 **With automatic updates (recommended):**
 1. Install [Obtainium](https://obtainium.imranr.dev) (from its page or from F-Droid).
 2. In Obtainium tap **Add app**, paste `https://github.com/Pampaj7/folio-releases` and tap **Add**.
-3. Tap **Install**. Obtainium tells you about every new version and installs it.
+3. Tap **Install**. Obtainium tells you about every new version and installs it. If it ever asks which file to install, open Folio's settings in Obtainium and turn on **Attempt to filter APKs by CPU architecture** (or put `arm64-v8a` in **Filter APKs by regular expression**).
 
-**Once, by hand:** download `folio-<version>.apk` from the [latest release](https://github.com/Pampaj7/folio-releases/releases/latest) on the device and open it. Android asks you to allow installs from your browser or file manager the first time: allow it, then go back and tap **Install**. To update, install the new APK over the old one: your notes stay.
+**Once, by hand:** download `folio-<version>-arm64-v8a.apk` (`armeabi-v7a` on an older 32-bit device) from the [latest release](https://github.com/Pampaj7/folio-releases/releases/latest) on the device and open it. Android asks you to allow installs from your browser or file manager the first time: allow it, then go back and tap **Install**. To update, install the new APK over the old one: your notes stay.
 
 ## iPad (experimental)
 
@@ -42,7 +46,7 @@ When a release includes them:
 
 <details><summary><b>Come si installa (italiano)</b></summary>
 
-**Android:** installa [Obtainium](https://obtainium.imranr.dev), tocca **Add app**, incolla `https://github.com/Pampaj7/folio-releases`, poi **Add** e **Install**: ti avvisa e installa ogni nuova versione. Oppure scarica `folio-<versione>.apk` dall'[ultima release](https://github.com/Pampaj7/folio-releases/releases/latest) sul dispositivo e aprilo; la prima volta Android chiede di consentire l'installazione dal browser o dal gestore file. Installando un APK nuovo sopra il vecchio, le note restano.
+**Android:** installa [Obtainium](https://obtainium.imranr.dev), tocca **Add app**, incolla `https://github.com/Pampaj7/folio-releases`, poi **Add** e **Install**: ti avvisa e installa ogni nuova versione. Obtainium sceglie da solo il file giusto per il processore; se chiede quale installare, nelle impostazioni di Folio in Obtainium attiva **Attempt to filter APKs by CPU architecture**. Oppure scarica `folio-<versione>-arm64-v8a.apk` (`armeabi-v7a` su un dispositivo a 32 bit più vecchio) dall'[ultima release](https://github.com/Pampaj7/folio-releases/releases/latest) sul dispositivo e aprilo; la prima volta Android chiede di consentire l'installazione dal browser o dal gestore file. Installando un APK nuovo sopra il vecchio, le note restano.
 
 **iPad (sperimentale):** Folio non è ancora sull'App Store. Configura [SideStore](https://sidestore.io) seguendo [la sua guida](https://docs.sidestore.io) (una volta, con un computer), poi in **Sources** tocca **+**, incolla `https://github.com/Pampaj7/folio-releases/releases/latest/download/folio-sidestore.json` e installa Folio da lì. Con un Apple ID gratuito l'app resta firmata 7 giorni: apri SideStore ogni tanto, con il Wi-Fi, per rinnovarla. In alternativa installa `folio-<versione>.ipa` con [AltStore](https://altstore.io) o [Sideloadly](https://sideloadly.io).
 
