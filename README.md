@@ -1,22 +1,76 @@
-<p align="center"><img src="icon.png" width="112" alt="Folio icon"></p>
+<p align="center"><img src="icon.png" width="120" alt="Folio icon"></p>
 
 <h1 align="center">Folio</h1>
 
-<p align="center">A fast, private handwriting notebook for tablets.<br>
+<p align="center"><b>A fast, private handwriting notebook for tablets.</b><br>
 Notebooks, sections and pages, PDFs, typed text, pictures and audio, all kept on your device.<br>
 No account, no servers, no ads, no telemetry.</p>
 
-<p align="center"><a href="https://github.com/Pampaj7/folio-releases/releases/latest"><b>⬇ Download the latest version</b></a></p>
+<p align="center">
+  <a href="https://github.com/Pampaj7/folio-releases/releases/latest"><img src="https://img.shields.io/github/v/release/Pampaj7/folio-releases?label=latest&color=1a73e8" alt="Latest version"></a>
+  <a href="https://github.com/Pampaj7/folio-releases/releases"><img src="https://img.shields.io/github/downloads/Pampaj7/folio-releases/total?color=34a853" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/Android-6%2B-3ddc84?logo=android&logoColor=white" alt="Android 6 or later">
+  <img src="https://img.shields.io/badge/iPad-experimental-999999?logo=apple&logoColor=white" alt="iPad, experimental">
+  <img src="https://img.shields.io/badge/Windows%20%7C%20macOS-when%20included-5c6bc0" alt="Windows and macOS">
+</p>
+
+<p align="center"><a href="https://github.com/Pampaj7/folio-releases/releases/latest"><b>⬇&nbsp; Download the latest version</b></a></p>
+
+<p align="center"><img src="screenshots/look-liquid-glass-light.webp" width="900" alt="Folio in the Liquid Glass look: library, a handwritten page and the pages panel"></p>
+
+## What it does
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+✍️ **Handwriting that keeps up**<br>
+Nine pen kinds with pressure and tilt, round and chisel highlighters that never darken where they overlap, and shapes that snap clean when you hold the pen still.
+
+📄 **PDFs you can write on**<br>
+Import PDFs, search and highlight their text, annotate them, and export back to a real vector PDF.
+
+🔍 **Magnifier strip**<br>
+Write large in a zoomed strip while small, crisp ink lands on the page.
+
+</td>
+<td width="50%" valign="top">
+
+🎨 **Five looks, light and dark**<br>
+Classic, Liquid Glass, Paper, Minimal and Matrix. In Liquid Glass the bars are real glass that bends the page beneath them (Android and desktop).
+
+🔄 **Sync without a cloud**<br>
+Your devices sync directly on your own network, end-to-end encrypted. Backups are a single `.folio` file, optionally password-protected.
+
+🔒 **Private by design**<br>
+No account and no tracking. Optional PIN or biometric lock, and private notebooks.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%"><img src="screenshots/feature-handwriting-shapes.webp" alt="Handwriting, highlighter and snapped shapes"></td>
+<td width="50%"><img src="screenshots/look-liquid-glass-dark.webp" alt="Liquid Glass, dark"></td>
+</tr>
+<tr>
+<td width="50%"><img src="screenshots/layout-side-by-side.webp" alt="Two pages side by side"></td>
+<td width="50%"><img src="screenshots/feature-settings-looks.webp" alt="Choosing a look in Settings"></td>
+</tr>
+</table>
+
+## Get it
 
 This repository only hosts the **installers** of each version. Every [release](https://github.com/Pampaj7/folio-releases/releases) lists what is new, its files and their SHA-256 checksums (`SHA256SUMS`).
 
 | Device | What to install |
 | :--- | :--- |
-| Android 6 or later, most phones and tablets | `folio-<version>-arm64-v8a.apk`, best through Obtainium |
-| Android 6 or later, older 32-bit phones and tablets | `folio-<version>-armeabi-v7a.apk` |
-| Android 6 or later, Intel or AMD devices (Chromebooks, emulators) | `folio-<version>-x86_64.apk` |
-| iPad, iPadOS 15 or later (experimental) | through SideStore, or `folio-<version>.ipa` |
-| Windows 10 or later, macOS | `folio-<version>-windows.zip`, `folio-<version>-macos.zip`, when a release includes them |
+| 🤖 Android 6 or later, most phones and tablets | `folio-<version>-arm64-v8a.apk`, best through Obtainium |
+| 🤖 Android 6 or later, older 32-bit phones and tablets | `folio-<version>-armeabi-v7a.apk` |
+| 🤖 Android 6 or later, Intel or AMD devices (Chromebooks, emulators) | `folio-<version>-x86_64.apk` |
+|  iPad, iPadOS 15 or later (experimental) | through SideStore, or `folio-<version>.ipa` |
+| 💻 Windows 10 or later, macOS | `folio-<version>-windows.zip`, `folio-<version>-macos.zip`, when a release includes them |
 
 Each Android file holds only what one kind of processor needs (about 13 MB). Obtainium picks the right one by itself.
 
