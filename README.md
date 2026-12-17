@@ -62,7 +62,7 @@ No account and no tracking. Optional PIN or biometric lock, and private notebook
 
 ## Get it
 
-This repository only hosts the **installers** of each version. Every [release](https://github.com/Pampaj7/folio-releases/releases) lists what is new, its files and their SHA-256 checksums (`SHA256SUMS`).
+This repository only hosts the **installers** of each version. Read the [privacy policy](PRIVACY.md). Every [release](https://github.com/Pampaj7/folio-releases/releases) lists what is new, its files and their SHA-256 checksums (`SHA256SUMS`).
 
 | Device | What to install |
 | :--- | :--- |
